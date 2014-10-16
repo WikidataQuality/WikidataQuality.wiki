@@ -7,6 +7,12 @@
   * Wikipedia, Wikimedia Commons, Wikidata
   * Wissenschaftsschiff, Datentankstelle
 3. Präsentation/Besprechung Wikidata
-  * Allgemeinheit bzgl. Sprachen (direkt übersetzbar), Attribute, Referenzen zu anderen DBs, Qualifier, Referenzen, Ranks
-  *  
+  * Begriffe/Tools: Allgemeinheit bzgl. Sprachen (direkt übersetzbar), Attribute, Referenzen zu anderen DBs, Qualifier, Referenzen, Ranks
+  * Ziel Wikidata: Ünterstützung der Wikipedien, strukturierte Daten
+  * Begriffe/Tools: revision history, diffs, recent changes
+  * Community Portal
+  * "nicht Wahrheit, sondern was Quellen sagen"
+  * keine Restriktionen
+  * Projekt:
+     * 
 
