@@ -13,3 +13,4 @@
  * Specific subsets (like film) could be compared with other databases (IMDb)
  * Search for other references
  * Validate plausibility (like size of a planet, or few value possibilities like gender)
+ * Check correctness/plausibility of given references by looking them up
