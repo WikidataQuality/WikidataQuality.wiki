@@ -36,7 +36,7 @@
          * Input der Community holen (Hinzufügen von Quellen, Reports)
        * BP
          * Aufteilung in 2er-Gruppen bzgl. Themen
-         * Vorschläge zur herangehensweise an Probleme (auch technisch), bei Hangout abgleichen
+         * Vorschläge zur herangehensweise an Probleme (auch technisch), Präsentation in 2 Wochen
        * Kommunikation
          * Termin für regelmäßiges internes Treffen finden (BP)
          * Slots für Hangout mit WMDE (1x pro Woche)
@@ -44,6 +44,4 @@
          * Tasks über Trello verwalten?! waiting...
        * Links
          * Übersicht über Tasks von WMDE: sb.wmflabs.org
-         * IRC Channel
-
-
+         * IRC Channel: #wikidata auf freenode (chat.freenode.net)
