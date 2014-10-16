@@ -13,6 +13,9 @@
   * Community Portal
   * "nicht Wahrheit, sondern was **Quellen** sagen"
   * **keine Restriktionen**
-  * Projekt:
-     * 
+  * Projekt
+    * Anreicherung mit Quellinformationen
+       * viele Referenzen fehlen -> Ansatz finden für das Eintragen von Referenzen
+       * In zugehöriger Wikipedia nach Referenzen suchen?
+       * Wie liegt die Information dort vor?
 
