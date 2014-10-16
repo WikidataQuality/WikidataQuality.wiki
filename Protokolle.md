@@ -45,3 +45,5 @@
        * Links
          * Übersicht über Tasks von WMDE: sb.wmflabs.org
          * IRC Channel: #wikidata auf freenode (chat.freenode.net)
+
+***
