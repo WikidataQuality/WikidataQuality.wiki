@@ -1,2 +1,2 @@
-* Constraint Violations Summary: https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary
-* All Properties with their constraint violations: https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/All_properties
+* [Consraint Violations Summary](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary)
+* [All Properties with their constraint violations](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/All_properties) 
