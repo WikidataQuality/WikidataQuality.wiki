@@ -5,3 +5,10 @@
 ## sources
 * [Information and rules for sources]
 (http://www.wikidata.org/wiki/Help:Sources)
+
+
+## general stuff
+* [Wikidata Glossary]
+(https://www.wikidata.org/wiki/Wikidata:Glossary)
+
+## WMDE
