@@ -20,3 +20,7 @@ Example: sister city --> symmetric
 
 
 ***
+### When beeing on the violation-report-site
+
+* instead of Q61 : Q90 write Washington, D.C. (Q61) : Paris (Q90) so both human and machine can read it
+* if clicking on it redirect to the sister-city-part of the page where the red exclamation mark indicated the problem
