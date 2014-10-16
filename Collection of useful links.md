@@ -5,10 +5,12 @@
 * [Wikimedia Sprint Tasks](http://sb.wmflabs.org)
 
 ## Transparent error recognition
+* [Constraint violation report input](https://www.wikidata.org/wiki/Wikidata:Constraint_violation_report_input)
 * [Consraint Violations Summary](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary)
 * [All Properties with their constraint violations](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/All_properties) 
 
 ## Sources
+* [Referencing improvements input](https://www.wikidata.org/wiki/Wikidata:Referencing_improvements_input)
 * [Information and rules for sources](http://www.wikidata.org/wiki/Help:Sources)
 
 ## Further Literature Research
@@ -17,3 +19,6 @@
 * [Universitätsbibliothek Potsdam](http://info.ub.uni-potsdam.de/)
 * [Datenbank-Infosystem](http://rzblx10.uni-regensburg.de/dbinfo/fachliste.php?lett=l)
 * [ACM Digital Library](http://dl.acm.org/)
+
+## Useful Github Repositories
+* [Wikidata-lib (including lib of our predecessor](https://github.com/Wikidata-lib)
