@@ -11,3 +11,12 @@ Example: sister city --> symmetric
 * Paris doesn't reference back --> red exclamation mark
  * user can let us automatically add the the current city as a sister city of the referenced item or ignore the warning or reports us that the warning is unnecessairy
  * same for self-reference: delete, ignore or report
+
+* When you are on a page that is referenced by other pages but doesn't list them itself
+![missing cities ](https://github.com/WikidataQuality/WikidataQuality/blob/master/images/Paris.jpg) 
+* red exclamation mark makes the user aware that there might be a problem
+ * popup describes problem and gives the user a dropdown menu to add missing cities
+ * when he clicks on one of those cities, he gets back to the familiar adding menue
+
+
+***
