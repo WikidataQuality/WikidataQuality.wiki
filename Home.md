@@ -1,8 +1,11 @@
 Welcome to the WikidataQuality wiki!
 
 ## Sections
-We are currently working on three different section to improve the data quality on wikidata.
+We are currently working on three different sections to improve the data quality on wikidata.
 
 * [Transparent error recognition](https://github.com/WikidataQuality/WikidataQuality/wiki/Transparent-error-recognition)
+  * Noticing errors at editing time and giving the user advice on how to avoid them by checking constraints and suggesting solutions to violations
 * [Validation based on external data](https://github.com/WikidataQuality/WikidataQuality/wiki/Validation-based-on-external-data)
+  * Using all kinds of external sources to validate the data, test its plausibility and check the references
 * [Adding references](https://github.com/WikidataQuality/WikidataQuality/wiki/Adding-References)
+  * Making it easier to enter new references, giving recommendations on how to reference a source and checking if a reference is necessary
