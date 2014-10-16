@@ -13,9 +13,37 @@
   * Community Portal
   * "nicht Wahrheit, sondern was **Quellen** sagen"
   * **keine Restriktionen**
+  * Vorgängerprojekt: Vorschläge, aber immer noch per Hand editierbar
   * Projekt
     * Anreicherung mit Quellinformationen
        * viele Referenzen fehlen -> Ansatz finden für das Eintragen von Referenzen
        * In zugehöriger Wikipedia nach Referenzen suchen?
        * Wie liegt die Information dort vor?
+       * Handling von "no value", "unknown" values
+    * Transparente Fehlererkennung
+       * property page (P109)
+       * constraint violations, reports (property -> discussion -> identifier)
+         * Benutzerfreundlichkeit: Finden, Bedienen, Fehler beheben
+         * Integration in Artikel? Beim Editieren? IDs lesbar machen
+         * Aktualität der Reports
+         * **Unterklassen** in der Software nur **Konvention** -> Wie eintragen? Wie regide?
+         * Werte vorschlagen: Problem der Allgemeinheit
+    * Validierung mit externen Daten
+       * Werte für Eigenschaften durch Quellen bestätigen -> basierend auf IDs zugehörige Einträge finden? WikiQuery?
+       * Externes Vokabular als großes Potential
+  * Weitere Vorgehensweise
+       * Wikidata
+         * Input der Community holen (Hinzufügen von Quellen, Reports)
+       * BP
+         * Aufteilung in 2er-Gruppen bzgl. Themen
+         * Vorschläge zur herangehensweise an Probleme (auch technisch), bei Hangout abgleichen
+       * Kommunikation
+         * Termin für regelmäßiges internes Treffen finden (BP)
+         * Slots für Hangout mit WMDE (1x pro Woche)
+         * Slots für Treffen mit Betreuern (1x pro Woche)
+         * Tasks über Trello verwalten?! waiting...
+       * Links
+         * Übersicht über Tasks von WMDE: sb.wmflabs.org
+         * IRC Channel
+
 
