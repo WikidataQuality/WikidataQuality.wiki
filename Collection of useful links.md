@@ -2,7 +2,7 @@
 * [Wikidata Glossary](https://www.wikidata.org/wiki/Wikidata:Glossary)
 
 ## WMDE
-* [Wikimedia Sprint Tasks](https://www.sb.wmflabs.org)
+* [Wikimedia Sprint Tasks](http://sb.wmflabs.org)
 
 ## Transparent error recognition
 * [Consraint Violations Summary](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary)
