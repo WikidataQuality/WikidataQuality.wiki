@@ -7,7 +7,7 @@
 * Difficult to develop a overall solution for validating
   * It's possible to search for a single value, but not for alternative values that might be correct (endless possibilities)
 
-## Rainbow Unicorn Solutions:
+## Solutions:
  * Ask / force the user to enter a reference
  * Suggest the references named in the Wikipedia article
  * Specific subsets (like film) could be compared with other databases (IMDb)
