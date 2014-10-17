@@ -5,9 +5,13 @@ To figure out our next steps we asked ourselves what the difficulty in adding re
 (We would like to remark that we are not the user-group and the problems might lay in completely different directions.)  
 We identified the constant adding of items needed as values for the reference as one major problem.  
 But while we are not able to autocomplete the record of a book just by its title and the aid of external databases, the item has to be created by the editor.  
-We thought of simplifying the process by adding a "create item" drop-down list box that leads to a menu that contains the different types of sources (book, newspaper article, databases, ...).  
-Selecting one triggers a partly predefined pop-up or something similar that already contains the at least demanded properties (e.g. a book is an instance of book and requires a title and an author).  
-This allows the editor to stay in the workflow and add the new references without further information of what properties are required.  
+We thought of simplifying the process by adding a "create item" drop-down list box that leads to a menu that contains the different types of sources (book, newspaper article, databases, ...).
+
+<img src="https://github.com/WikidataQuality/WikidataQuality/blob/master/images/mockup_01.png" alt="suggestions" height="100"> <img src="https://github.com/WikidataQuality/WikidataQuality/blob/master/images/mockup_02.png" alt=""create item" box" height="100">
+
+Selecting one triggers a partly predefined pop-up or something similar that already contains the at least demanded properties (e.g. a book is an instance of book and requires a title and an author).
+
+<img src="https://github.com/WikidataQuality/WikidataQuality/blob/master/images/mockup_03.png" alt="menu" height="200"> <img src="https://github.com/WikidataQuality/WikidataQuality/blob/master/images/mockup_04.png" alt="pop-up" height="200">
 
 ## Hints while editing statements
 To get users to add references when editing statements, a short notice can be shown, that informs the users about the importance of sources in wikidata. In some cases sources are not required (see [help page](http://www.wikidata.org/wiki/Help:Sources#When_to_source_a_statement)). Then this notice must not be displayed.
