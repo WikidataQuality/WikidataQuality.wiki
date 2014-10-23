@@ -1,5 +1,6 @@
 ## General stuff
 * [Wikidata Glossary](https://www.wikidata.org/wiki/Wikidata:Glossary)
+* [Wikimedia Etherpads](http://etherpad.wikimedia.org/)
 
 ## WMDE
 * [Wikimedia Sprint Tasks](http://sb.wmflabs.org)
