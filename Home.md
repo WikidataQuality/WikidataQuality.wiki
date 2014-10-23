@@ -1,6 +1,25 @@
+WikidataQuality
+===============
+
 Welcome to the WikidataQuality wiki!
 
-## Sections
+## The team
+
+**Communicator/spokesperson:**
+Tamara Slosarek<br />
+tamara.slosarek@student.hpi.de<br />
+https://github.com/tamslo
+
+**Internal project manager:**
+Andreas Burmeister<br />
+andreas.burmeister@student.hpi.de<br />
+https://github.com/andreasburmeister
+
+**Contact:**<br />
+For questions and suggestions please contact our communicator or drop us a few lines at:<br />
+BP2014N1-intern@hpi.de
+
+## The project
 We are currently working on three different sections to improve the data quality on wikidata.
 
 * [Transparent error recognition](https://github.com/WikidataQuality/WikidataQuality/wiki/Transparent-error-recognition)
