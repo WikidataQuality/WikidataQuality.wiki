@@ -9,6 +9,8 @@
 * [Constraint violation report input](https://www.wikidata.org/wiki/Wikidata:Constraint_violation_report_input)
 * [Constraint violations summary](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary)
 * [All Properties with their constraint violations](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/All_properties) 
+* [Query Tool by magnusmanske]
+(http://wdq.wmflabs.org/api_documentation.html)
 
 ## Wikidata: Sources, References
 * [Referencing improvements input](https://www.wikidata.org/wiki/Wikidata:Referencing_improvements_input)
