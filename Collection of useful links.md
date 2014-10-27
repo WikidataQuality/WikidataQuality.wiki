@@ -17,6 +17,10 @@
 * [Referencing improvements input](https://www.wikidata.org/wiki/Wikidata:Referencing_improvements_input)
 * [Information and rules for sources](http://www.wikidata.org/wiki/Help:Sources)
 
+## Wikidata: API
+* [Quick start](https://www.mediawiki.org/wiki/API:Main_page)
+* [Documentation](https://www.wikidata.org/w/api.php)
+
 ## Further Literature Research
 * [Google Scholar](http://scholar.google.com)
 * [Computer Science Bibliography](http://www.informatik.uni-trier.de/~ley/db/conf/indexa.html)
