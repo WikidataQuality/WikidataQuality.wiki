@@ -23,3 +23,7 @@ Some properties have contraints, which can be used to add sources to statements.
 If two items refer to each other by a symmetric property, but only one of them has a reference for that, this reference can be used for the second item, too. The user could be asked, if the reference should be taken for the second item, too.
 
 The other existing contraints of wikipedia have to be checked for applicability of the concept. 
+
+## Import references from external sources
+There might be a suitable tool for creating references from PDFs, websites etc. that might be used for our purpose.  
+In case of Wikipedia mentioned as a reference, it might be possible to provide the references in the regarding article as potentially suitable references.
