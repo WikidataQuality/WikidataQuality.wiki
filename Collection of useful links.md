@@ -9,6 +9,7 @@
 ## Wikidata: Constraint Violations
 * [Constraint violation report input](https://www.wikidata.org/wiki/Wikidata:Constraint_violation_report_input)
 * [Constraint violations summary](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary)
+* [Template:Constraint](http://www.wikidata.org/wiki/Template:Constraint)
 * [All Properties with their constraint violations](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/All_properties) 
 * [All properties with constraints](http://www.wikidata.org/wiki/Category:Properties_with_constraints)
 * [Query Tool by magnusmanske]
