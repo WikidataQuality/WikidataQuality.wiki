@@ -23,7 +23,7 @@
 * Violation Example: Franz Kafka has country of citizenship Austria-Hungary, which is no possible value
 
 ### Symmetric
-... symmetric property: items linked with this property by [item A] should also have this property with [item A] as value.
+... symmetric property: items linked with this property by item A should also have this property with item A as value.
 * 13 properties with constraint "Symmetric"
 * Violation Example: sister city - Violations count: 4586; Paris is sister city of Rome, Rome should be sister city of Paris
 
