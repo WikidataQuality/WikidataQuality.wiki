@@ -27,3 +27,11 @@ Detailed Example: sister city --> symmetric (other improvement suggestions on co
 * if clicking on it redirect to the sister-city-part of the page where the red exclamation mark indicated the problem
 
 * 3 constraints are not used anymore!? Template:Constraint:Self_link, Template:Constraint:Bad_value, Template:Constraint:Existing_category
+
+***
+### Data Profiling
+
+General idea: If we track some metadata about certain item/properties/…, (like min, max, average, data type) we could build some constraints automatically. They could be checked when someone enters a value, so he gets prompted, when he tries to enter a value that seems to be different from those that already are in our database.
+For Example:
+Every property has DataType. If it is a QuantityValue, one could save the minimum, maximum and average value, maybe also some statistic sugar like variance etc. If there is a significant amount of data, the user gets a warning like “The value you entered is lower than the lowest value/higher than the highest value that someone has entered before. Are you sure about it?” when he tries to enter a value without a reference.
+Same idea if the DataType is Item: One could safe, which items get usually entered and compare them to what the user tries to enter. 
