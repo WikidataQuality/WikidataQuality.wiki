@@ -11,7 +11,6 @@
 * [Constraint violations summary](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary)
 * [All Properties with their constraint violations](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/All_properties) 
 * [All properties with constraints](http://www.wikidata.org/wiki/Category:Properties_with_constraints)
-* 
 * [Query Tool by magnusmanske]
 (http://wdq.wmflabs.org/api_documentation.html)
 
@@ -25,6 +24,10 @@
 
 ## Wikidata Analytics
 * [Github Repo](https://github.com/vrandezo/wikidata-analytics)
+
+## WMDE Ask Queries on Github
+* [Wikibase Query Enginge](https://github.com/wmde/WikibaseQueryEngine)
+* [Ask](https://github.com/wmde/Ask)
 
 ## Further Literature Research
 * [Google Scholar](http://scholar.google.com)
