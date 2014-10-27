@@ -17,6 +17,7 @@ Detailed Example: sister city --> symmetric (other improvement suggestions on co
 * red exclamation mark makes the user aware that there might be a problem
  * popup describes problem and gives the user a dropdown menu to add missing cities
  * when he clicks on one of those cities, he gets back to the familiar adding menue
+* alternative to the exclamation mark: a link that says "there are <a number of> more possible values" that opens the mentioned menu
 
 
 ***
