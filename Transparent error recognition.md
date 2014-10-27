@@ -1,5 +1,5 @@
 # Transparent error recognition
-Example: sister city --> symmetric
+Detailed Example: sister city --> symmetric (other improvement suggestions on constraint violations [here](https://github.com/WikidataQuality/WikidataQuality/wiki/Constraints)
 
 ### While editing
 * When adding a totally new sister city:
