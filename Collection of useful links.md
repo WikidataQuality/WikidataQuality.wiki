@@ -10,6 +10,8 @@
 * [Constraint violation report input](https://www.wikidata.org/wiki/Wikidata:Constraint_violation_report_input)
 * [Constraint violations summary](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary)
 * [All Properties with their constraint violations](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/All_properties) 
+* [All properties with constraints](http://www.wikidata.org/wiki/Category:Properties_with_constraints)
+* 
 * [Query Tool by magnusmanske]
 (http://wdq.wmflabs.org/api_documentation.html)
 
@@ -20,6 +22,9 @@
 ## Wikidata: API
 * [Quick start](https://www.mediawiki.org/wiki/API:Main_page)
 * [Documentation](https://www.wikidata.org/w/api.php)
+
+## Wikidata Analytics
+* [Github Repo](https://github.com/vrandezo/wikidata-analytics)
 
 ## Further Literature Research
 * [Google Scholar](http://scholar.google.com)
