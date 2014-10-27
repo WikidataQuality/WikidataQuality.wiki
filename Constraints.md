@@ -22,7 +22,7 @@
 * Most violations: Country of citizenship must be one of ... - 17071 violations
 * Violation Example: Franz Kafka has country of citizenship Austria-Hungary, which is no possible value
 
-###Symmetric
+### Symmetric
 ... symmetric property: items linked with this property by [item A] should also have this property with [item A] as value.
 * 13 properties with constraint "Symmetric"
 * Violation Example: sister city - Violations count: 4586; Paris is sister city of Rome, Rome should be sister city of Paris
@@ -33,10 +33,23 @@
 * Example: "Plato" has "student of" with value "Socrates" => "Socrates" has "student" with value "Plato"
 * Example: "South America" has "part of" with value "Earth" => "Earth" has "has part" with value "South America"
 
+### Self link
+_(missing template)_
+... an item's property references itself.
+* Most violations: Country - 192 violations
+* Violation example: Norway has a property Country with value Norway
+
 ### Existing file
 ... value must be a well-formed name of an existing file (no underscores instead of spaces, no leading or trailing spaces, don't include full path of Commons, ...).
 * 25 properties with constraints on "Existing Type"
 * Example: references file have to exist
+
+### Existing category
+_(missing template)_
+... value must be an existing Wikidata category.
+* 1 property with constraint on "Existing category" (Commons category)
+* Example: referenced Commons categories have to exist
+
 
 ### Target required claim
 ... target items should have specified statement:  If item A has this property with value item B, item B is required to have specified statement.
