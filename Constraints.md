@@ -4,6 +4,7 @@
 ... property generally contains a single value.
 * 403 properties with constraint "Single value"
 * Violation Example: date of birth - Violations count: 6668; Jesus Christ has two dates (-0002, -0007) instead of one
+* improve that if a date is deprecated there is no violation anymore
 
 ### Unique value
 ... property should contain an unique value, usually used for identifiers.
