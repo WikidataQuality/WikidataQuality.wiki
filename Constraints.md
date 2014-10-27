@@ -1,4 +1,4 @@
-## Overview over existing constraints
+## Values
 
 ### Single value
 ... property generally contains a single value.
@@ -11,10 +11,31 @@
 * 381 properties with constraints on "Value constraints"
 * Example: "Paris city digital code" has to have an unique value
 
-### Format
-... value must be in the specified format (regular expression) and must not include leading or trailing whitespaces, non printable characters, %20 mark, etc.
-* 377 properties with constrains on "Format"
-* Example: ISBN-13 values have to be in the correct format
+### Bad value
+_(missing template -- might not be used anymore)_
+
+... the given value is not suitable or rather not accurate enough.
+* 2 properties with constraints on "Bad value"
+* Example: The date of birth of Gottfried Sellius is 1704 which is considered not accurate enough
+
+### Multi value
+... a property generally contains two or more values.
+* 3 properties with constraints on "multi value"
+* Example: "The Matrix" has "cast member" with values "Laurence Fishburne", "Keanu Reeves", "Carrie-Anne Moss", ...
+
+### Range
+... values should be in the range from {{{min}}} to {{{max}}}. (Works only with _time_ and _number_.)
+* 63 properties with constraints on "Range"
+* Example: Publication date values should be in the range from 1753 to current time.
+* Most violations: Gini coefficient should be in range from 0 to 1 - 11 violations
+* Violation example: Gini coefficient of the United States of America is +47.7
+
+### Diff within range
+... differences  to the {{{base property}}}'s value should be in the range from {{{min}}} to {{{max}}}. (Works only with _time_ and _number_.)
+* 2 properties with constraints on "Diff within range"
+* Example: The difference in the date of dissolution and the date of foundation or creation should be in the range from 0 to 2000.
+
+## Relations between items
 
 ### One of
 ... One of {{{values}}}: value must be one of the specified items.
@@ -41,26 +62,10 @@ _(missing template)_
 * Most violations: Country - 192 violations
 * Violation example: Norway has a property Country with value Norway
 
-### Existing file
-... value must be a well-formed name of an existing file (no underscores instead of spaces, no leading or trailing spaces, don't include full path of Commons, ...).
-* 25 properties with constraints on "Existing Type"
-* Example: references file have to exist
-
-### Existing category
-_(missing template)_
-
-... value must be an existing Wikidata category.
-* 1 property with constraint on "Existing category" (Commons category)
-* Example: referenced Commons categories have to exist
-
-
-### Target required claim
-... target items should have specified statement:  If item A has this property with value item B, item B is required to have specified statement.
-* 83 properties with constraint "Target required claim"
-* Violation Example: place of birth - Violations count: 14766; Target items of "place of birth" should have a statement with "country"; Barack Obama has place of birth Kapiolani Medical Center for Women and Children which isn't a country
+## Dependencies between items
 
 ### Item
-... allows to check if items using a given property also use other properties. "Items with this property should also have item X."
+... allows to check if items using a given property also use other properties. "Items with this property should also have item X as property."
 * 314 properties with constraints on "item"
 * Example: items with "date of birth" should also have "place of birth"
 
@@ -74,39 +79,35 @@ _(missing template)_
 * 624 properties with constraints on "Type" (same category as "Type")
 * Example: "founder" has to be "instance of" "person" or "subclass of" "person" or subclass thereof
 
-### Range
-... values should be in the range from {{{min}}} to {{{max}}}. (Works only with _time_ and _number_.)
-* 63 properties with constraints on "Range"
-* Example: Publication date values should be in the range from 1753 to current time.
-* Most violations: Gini coefficient should be in range from 0 to 1 - 11 violations
-* Violation example: Gini coefficient of the United States of America is +47.7
-
-### Diff within range
-... differences  to the {{{base property}}}'s value should be in the range from {{{min}}} to {{{max}}}. (Works only with _time_ and _number_.)
-* 2 properties with constraints on "Diff within range"
-* Example: The difference in the date of dissolution and the date of foundation or creation should be in the range from 0 to 2000.
-
-### Bad value
-_(missing template -- might not be used anymore)_
-
-... the given value is not suitable or rather not accurate enough.
-* 2 properties with constraints on "Bad value"
-* Example: The date of birth of Gottfried Sellius is 1704 which is considered not accurate enough
-
-### Multi value
-... a property generally contains two or more values.
-* 3 properties with constraints on "multi value"
-* Example: "The Matrix" has "cast member" with values "Laurence Fishburne", "Keanu Reeves", "Carrie-Anne Moss", ...
-
 ### Conflicts with
 ... this property must not be used with listed properties and values.
 * 37 properties with constraints on "Conflicts with"
 * Example: Country conflicts with Instance of : human and Wikimedia disambiguation page
 
+### Target required claim
+... target items should have specified statement:  If item A has this property with value item B, item B is required to have specified statement.
+* 83 properties with constraint "Target required claim"
+* Violation Example: place of birth - Violations count: 14766; Target items of "place of birth" should have a statement with "country"; Barack Obama has place of birth Kapiolani Medical Center for Women and Children which isn't a country
 
+## Technical Constraints
 
-## Potential improvements
-...
+### Format
+... value must be in the specified format (regular expression) and must not include leading or trailing whitespaces, non printable characters, %20 mark, etc.
+* 377 properties with constrains on "Format"
+* Example: ISBN-13 values have to be in the correct format
+
+### Existing file
+... value must be a well-formed name of an existing file (no underscores instead of spaces, no leading or trailing spaces, don't include full path of Commons, ...).
+* 25 properties with constraints on "Existing Type"
+* Example: references file have to exist
+
+### Existing category
+_(missing template)_
+
+... value must be an existing Wikidata category.
+* 1 property with constraint on "Existing category" (Commons category)
+* Example: referenced Commons categories have to exist
+
 
 ## Statistics
 ...
