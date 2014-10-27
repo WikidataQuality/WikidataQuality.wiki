@@ -35,6 +35,6 @@ General idea: If we track some metadata about certain item/properties/…, (like
 
 For Example:
 
-Every property has DataType. If it is a QuantityValue, one could save the minimum, maximum and average value, maybe also some statistic sugar like variance etc. If there is a significant amount of data, the user gets a warning like “The value you entered is lower than the lowest value/higher than the highest value that someone has entered before. Are you sure about it?” when he tries to enter a value without a reference.
+Every property has a DataType. If it is a QuantityValue, one could save the minimum, maximum and average value, maybe also some statistic sugar like variance etc. If there is a significant amount of data, the user gets a warning like “The value you entered is lower than the lowest value/higher than the highest value that someone has entered before. Are you sure about it?” when he tries to enter a value without a reference.
 
 Same idea if the DataType is Item: One could safe, which items get usually entered and compare them to what the user tries to enter. 
