@@ -24,3 +24,5 @@ Example: sister city --> symmetric
 
 * instead of Q61 : Q90 write Washington, D.C. (Q61) : Paris (Q90) so both human and machine can read it
 * if clicking on it redirect to the sister-city-part of the page where the red exclamation mark indicated the problem
+
+* 3 constraints are not used anymore!? Template:Constraint:Self_link, Template:Constraint:Bad_value, Template:Constraint:Existing_category
