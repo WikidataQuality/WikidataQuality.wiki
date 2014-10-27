@@ -34,7 +34,7 @@
 * Example: "South America" has "part of" with value "Earth" => "Earth" has "has part" with value "South America"
 
 ### Self link
-_(missing template)_
+_(missing template)_  
 ... an item's property references itself.
 * Most violations: Country - 192 violations
 * Violation example: Norway has a property Country with value Norway
@@ -45,7 +45,7 @@ _(missing template)_
 * Example: references file have to exist
 
 ### Existing category
-_(missing template)_
+_(missing template)_  
 ... value must be an existing Wikidata category.
 * 1 property with constraint on "Existing category" (Commons category)
 * Example: referenced Commons categories have to exist
@@ -84,7 +84,7 @@ _(missing template)_
 * Example: The difference in the date of dissolution and the date of foundation or creation should be in the range from 0 to 2000.
 
 ### Bad value
-_(missing template -- might not be used anymore)_
+_(missing template -- might not be used anymore)_  
 ... the given value is not suitable or rather not accurate enough.
 * 2 properties with constraints on "Bad value"
 * Example: The date of birth of Gottfried Sellius is 1704 which is considered not accurate enough
