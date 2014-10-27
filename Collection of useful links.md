@@ -4,6 +4,7 @@
 
 ## WMDE
 * [Wikimedia Sprint Tasks](http://sb.wmflabs.org)
+* [Github site of Wikimedia including Wikidata](https://github.com/wmde/)
 
 ## Wikidata: Constraint Violations
 * [Constraint violation report input](https://www.wikidata.org/wiki/Wikidata:Constraint_violation_report_input)
