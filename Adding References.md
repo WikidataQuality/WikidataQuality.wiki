@@ -26,4 +26,4 @@ The other existing contraints of wikipedia have to be checked for applicability 
 
 ## Import references from external sources
 There might be a suitable tool for creating references from PDFs, websites etc. that might be used for our purpose.  
-In case of Wikipedia mentioned as a reference, it might be possible to provide the references in the regarding article as potentially suitable references.
+In case of Wikipedia mentioned as a reference, it might be possible to provide the references in the regarding article as potentially suitable references as suggestions for the editor.
