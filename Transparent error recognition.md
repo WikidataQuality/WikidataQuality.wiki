@@ -38,3 +38,7 @@ For Example:
 Every property has a DataType. If it is a QuantityValue, one could save the minimum, maximum and average value, maybe also some statistic sugar like variance etc. If there is a significant amount of data, the user gets a warning like “The value you entered is lower than the lowest value/higher than the highest value that someone has entered before. Are you sure about it?” when he tries to enter a value without a reference.
 
 Same idea if the DataType is Item: One could safe, which items get usually entered and compare them to what the user tries to enter. 
+
+As described in the paper "Detecting Errors in Numerical Linked Data using Cross-Checked Outlier Detection" one could try to identify outliners by calculating an average not only over the property "population" for example, but the average on the population of cities, villages, countries, continents etc. to avoid finding "false positives". These results could be written down in a nice human-readible list so that the community might check and validate the results.
+
+Of course there are "natural" outliners. To avoid that these appear on the list of possibly wrong values, we could try to cross-check those values (or even all values) with external data sources like DBpedia, ... 
