@@ -31,7 +31,7 @@ Detailed Example: sister city --> symmetric (other improvement suggestions on co
 ***
 ### Data Profiling
 
-General idea: If we track some metadata about certain item/properties/…, (like min, max, average, data type) we could build some constraints automatically. They could be checked when someone enters a value, so he gets prompted, when he tries to enter a value that seems to be different from those that already are in our database.
+General idea: If we track some metadata about certain item/properties/…, (like min, max, average, data type) we could build some constraints automatically. They could be checked when someone enters a value, so he gets prompted, when he tries to enter a value that seems to be different* from those that already are in our database.
 
 For Example:
 
@@ -42,3 +42,6 @@ Same idea if the DataType is Item: One could safe, which items get usually enter
 As described in the paper "Detecting Errors in Numerical Linked Data using Cross-Checked Outlier Detection" one could try to identify outliers by calculating an average not only over the property "population" for example, but the average on the population of cities, villages, countries, continents etc. to avoid finding "false positives". These results could be written down in a nice human-readible list so that the community might check and validate the results.
 
 Of course there are "natural" outliers. To avoid that these appear on the list of possibly wrong values, we could try to cross-check those values (or even all values) with external data sources like DBpedia, ... 
+
+*What is a different value, an outlier?  
+When working on numerical data, we can assume an underlying distribution of the values. This will in many cases be a gaussian distribution, but could also be modelled with a low-degree polynomial (i. e. fitting a smooth curve to the data, that is neither under- nor overfit). Values that differ very much from the distribution are considered outliers.
