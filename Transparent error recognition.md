@@ -39,6 +39,6 @@ Every property has a DataType. If it is a QuantityValue, one could save the mini
 
 Same idea if the DataType is Item: One could safe, which items get usually entered and compare them to what the user tries to enter. 
 
-As described in the paper "Detecting Errors in Numerical Linked Data using Cross-Checked Outlier Detection" one could try to identify outliners by calculating an average not only over the property "population" for example, but the average on the population of cities, villages, countries, continents etc. to avoid finding "false positives". These results could be written down in a nice human-readible list so that the community might check and validate the results.
+As described in the paper "Detecting Errors in Numerical Linked Data using Cross-Checked Outlier Detection" one could try to identify outliers by calculating an average not only over the property "population" for example, but the average on the population of cities, villages, countries, continents etc. to avoid finding "false positives". These results could be written down in a nice human-readible list so that the community might check and validate the results.
 
-Of course there are "natural" outliners. To avoid that these appear on the list of possibly wrong values, we could try to cross-check those values (or even all values) with external data sources like DBpedia, ... 
+Of course there are "natural" outliers. To avoid that these appear on the list of possibly wrong values, we could try to cross-check those values (or even all values) with external data sources like DBpedia, ... 
