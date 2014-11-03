@@ -22,7 +22,7 @@ Detailed Example: sister city --> symmetric (other improvement suggestions on co
 
 ***
 ### Example
-See examples/wikidata_paris
+See examples/wikidata_paris or [here](http://jonas.keutel.de/WikidataQuality/Paris%20-%20Wikidata.htm)
 
 ***
 ### When beeing on the violation-report-site
