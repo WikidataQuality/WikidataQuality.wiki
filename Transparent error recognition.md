@@ -21,6 +21,10 @@ Detailed Example: sister city --> symmetric (other improvement suggestions on co
 
 
 ***
+### Example
+See examples/wikidata_paris
+
+***
 ### When beeing on the violation-report-site
 
 * instead of Q61 : Q90 write Washington, D.C. (Q61) : Paris (Q90) so both human and machine can read it
