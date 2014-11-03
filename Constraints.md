@@ -107,7 +107,3 @@ _(missing template)_
 ... value must be an existing Wikidata category.
 * 1 property with constraint on "Existing category" (Commons category)
 * Example: referenced Commons categories have to exist
-
-
-## Example
-See examples/wikidata_paris
