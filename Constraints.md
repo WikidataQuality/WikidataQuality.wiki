@@ -109,5 +109,5 @@ _(missing template)_
 * Example: referenced Commons categories have to exist
 
 
-## Statistics
+## Example
 ...
