@@ -110,4 +110,4 @@ _(missing template)_
 
 
 ## Example
-...
+See examples/wikidata_paris
