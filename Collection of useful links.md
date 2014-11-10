@@ -21,6 +21,7 @@
 ## Wikidata: Sources, References
 * [Referencing improvements input](https://www.wikidata.org/wiki/Wikidata:Referencing_improvements_input)
 * [Information and rules for sources](http://www.wikidata.org/wiki/Help:Sources)
+* [Adding references with Visual Editor](http://www.mediawiki.org/wiki/Help:VisualEditor/User_guide/de?uselang=de#Einzelnachweise_bearbeiten)
 
 ## Wikidata: API
 * [Quick start](https://www.mediawiki.org/wiki/API:Main_page)
