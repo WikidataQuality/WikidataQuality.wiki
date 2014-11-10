@@ -42,3 +42,4 @@
 
 ## Useful Github Repositories
 * [Wikidata-lib (including lib of our predecessor)](https://github.com/Wikidata-lib)
+* [Dario Taborelli Cite-o-Meter}(http://tools.wmflabs.org/cite-o-meter/)
