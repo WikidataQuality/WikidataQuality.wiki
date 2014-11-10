@@ -30,7 +30,7 @@
 * [Github Repo](https://github.com/vrandezo/wikidata-analytics)
 
 ## Existing Tools
-* [Dario Taborelli Cite-o-Meter}(http://tools.wmflabs.org/cite-o-meter/)
+* [Dario Taborelli Cite-o-Meter](http://tools.wmflabs.org/cite-o-meter/)
 
 ## WMDE Ask Queries on Github
 * [Wikibase Query Enginge](https://github.com/wmde/WikibaseQueryEngine)
