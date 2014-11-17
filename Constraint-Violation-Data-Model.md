@@ -1,4 +1,4 @@
-###What we want to achieve by storing constraint violations
+##What we want to achieve by storing constraint violations
 
 * being able to show visitors of a page that there are constraint violations (highlight them)
 
@@ -16,12 +16,37 @@
 
 * maintaining a "whitelist" for intentional violations
 
-###Where and how to store constraint violations in order to be able to use them for transparent error recognition and to maintain them
+##Where and how to store constraint violations in order to be able to use them for transparent error recognition and to maintain them
 store in ...
 * statement on property (as qualifier ??)
 * additional table
 
-###Difficulty of Checking Constraint Violations
+###Data Model in Item Structure
+```
+<item>    
+   <name />    
+   <statement/claim>  
+      <property />
+      <value>  
+         ...  
+      </value>  
+      <violation>  
+          <constraint = "..."/>  
+          <value>  
+             ...  
+          </value>  
+      </violation>  
+      <violation>  
+         ...  
+      </violation> 
+   </statement/claim>  
+</item>
+```
+
+###Data Model in an Additional Table
+
+
+##Difficulty of Checking Constraint Violations
 
 * Single value  
 --> should be possible to check in real-time: if one tries to enter a statement with this constraint, one can see how many values there are
