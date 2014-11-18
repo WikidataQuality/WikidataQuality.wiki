@@ -1,9 +1,12 @@
 ## General stuff
 * [Wikidata Glossary](https://www.wikidata.org/wiki/Wikidata:Glossary)
 * [List of all properties](http://www.wikidata.org/wiki/Wikidata:List_of_properties/all_in_one_table)
-* [All datasets as a JSON dump](http://dumps.wikimedia.org/other/wikidata/)
-* [Complete XML dumps](http://dumps.wikimedia.org/wikidatawiki/)
 * [Wikimedia Etherpads](http://etherpad.wikimedia.org/)
+
+## Wikidata data
+* [An entity as xml (also works for other formats)](https://www.wikidata.org/wiki/Special:EntityData/Q42.xml)
+* [Complete XML dumps](http://dumps.wikimedia.org/wikidatawiki/)
+* [All datasets as a JSON dump](http://dumps.wikimedia.org/other/wikidata/)
 
 ## WMDE
 * [Wikimedia Sprint Tasks](http://sb.wmflabs.org)
