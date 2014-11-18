@@ -23,24 +23,69 @@ store in ...
 
 ###Data Model in Item Structure
 ```
-<item>    
-   <name />    
-   <statement/claim>  
-      <property />
-      <value>  
-         ...  
-      </value>  
-      <violation>  
-          <constraint = "..."/>  
-          <value>  
-             ...  
-          </value>  
-      </violation>  
-      <violation>  
-         ...  
-      </violation> 
-   </statement/claim>  
-</item>
+...
+<entity title="q...">  
+  <aliases>  
+     ...  
+  </aliases>  
+  <descriptions>  
+    ...  
+  </descriptions>  
+  <labels>  
+    ...  
+  </labels>  
+  <claims>  
+    <property id="p..." />  
+      <claim id="q...$..." type="statement" rank="...">  
+        <mainsnak snaktype="value" property="p..." datatype="monolingualtext">  
+          <datavalue type="monolingualtext">  
+            <value text="..." language="en" />  
+          </datavalue>  
+        </mainsnak>  
+        <qualifiers />  
+        <qualifiers-order />  
+        <references>
+          <reference hash="...">  
+            <snaks>  
+              <property id="p...">  
+                <snak snaktype="value" property="p..." datatype="url">  
+                  <datavalue value="..." type="string"/>  
+                </snak>  
+              </property>  
+            </snaks>  
+            <snak-order>  
+              ...  
+            </snak-order>  
+          </reference>  
+        </references>  
+      </claim>  
+    </property>  
+  </claims>  
+  <sitelinks>  
+    ...  
+  </sitelinks>  
+</entity>  
+...  
+```
+
+somehow needs to include something like:
+
+```
+...  
+<violations>  
+  <violation>  
+    <constraint = "..."/>  
+      <datavalue>  
+        ...  
+      </datavalue>  
+    </constraint>
+  </violation>   
+  <violation>  
+    ...  
+  </violation>  
+</violations>  
+...  
+
 ```
 
 ###Data Model in an Additional Table
