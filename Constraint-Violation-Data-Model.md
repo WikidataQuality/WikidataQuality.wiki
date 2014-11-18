@@ -35,7 +35,7 @@ store in ...
     ...  
   </labels>  
   <claims>  
-    <property id="p..." />  
+    <property id="p..." >  
       <claim id="q...$..." type="statement" rank="...">  
         <mainsnak snaktype="value" property="p..." datatype="monolingualtext">  
           <datavalue type="monolingualtext">  
