@@ -49,7 +49,7 @@ store in ...
             <snaks>  
               <property id="p...">  
                 <snak snaktype="value" property="p..." datatype="url">  
-                  <datavalue value="..." type="string"/>  
+                  <datavalue value="..." type="string" />  
                 </snak>  
               </property>  
             </snaks>  
@@ -68,17 +68,14 @@ store in ...
 ...  
 ```
 
-somehow needs to include something like:
+(the claim (?)) somehow needs to include something like:
 
 ```
 ...  
 <violations>  
   <violation>  
-    <constraint = "..."/>  
-      <datavalue>  
-        ...  
-      </datavalue>  
-    </constraint>
+    <constraint id="..." />  
+    <datavalue value="..." type="string" />  
   </violation>   
   <violation>  
     ...  
