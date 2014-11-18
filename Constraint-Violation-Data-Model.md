@@ -88,10 +88,8 @@ somehow needs to include something like:
 
 ```
 
-###Data Model in an Additional Table
 
-
-##Difficulty of Checking Constraint Violations
+###Difficulty of Checking Constraint Violations
 
 * Single value  
 --> should be possible to check in real-time: if one tries to enter a statement with this constraint, one can see how many values there are
