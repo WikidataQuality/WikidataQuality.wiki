@@ -9,4 +9,12 @@
 - [Constraints Summary](https://github.com/WikidataQuality/WikidataQuality/wiki/Constraints)
 
 - [Constraint Violation Data Model](https://github.com/WikidataQuality/WikidataQuality/wiki/Constraint-Violation-Data-Model)
+
+###Protocols
+
+- ...
+
+###Initial Project Ideas
+
+- ...
  
