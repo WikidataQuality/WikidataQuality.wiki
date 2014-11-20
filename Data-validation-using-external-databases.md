@@ -1,7 +1,7 @@
 ### Goals:
 * securing the correctness of the data of items where external DB identifiers are given (implemented for some good and widely used DBs using a consistent interface)
 * crosschecking values within Wikidata using third-party databases (if an ID for those DBs is given)
-* validating values using given DB identifiers and further adding the DB as reference (if validated) or give the possibility to correct the value (if not validated)
+* validating values using given DB identifiers and further adding the DB as reference (if validated) or give the possibility to correct the value (if not validated); maybe create an "external constraint violation" if data is not validated.
 
 ### Requirements:
 As a member of the Wikidata community, I want  
