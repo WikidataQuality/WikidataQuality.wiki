@@ -24,7 +24,6 @@ We are currently working on two different approaches to improve the data quality
 
 * [Data validation using external databases](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
 
-  Our goals are:
   * Detecting items that contain statements about external database identifiers,
   * Cross-checking other data within these items with the respective third-party databases,
   * Thus securing the correctness of the data in those items,
@@ -33,7 +32,6 @@ We are currently working on two different approaches to improve the data quality
 
 * [Using constraints more effectively](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
 
-  Our goals are:
   * Allowing for more complex constraints (as statements on properties),
   * Showing an editor of a claim which constraints exist on a given property,
   * Highlighting constraint violations directly where they occur (on a statement or property), and
