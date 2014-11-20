@@ -1,6 +1,7 @@
 ###Current Projects
 
-- ...
+- [Data validation using external databases](https://github.com/WikidataQuality/WikidataQuality/wiki/Data-validation-using-external-databases)
+- [Using contraints more effectively](https://github.com/WikidataQuality/WikidataQuality/wiki/Using-contraints-more-effectively)
 
 ###General Stuff
 
