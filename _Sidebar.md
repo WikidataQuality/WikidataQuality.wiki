@@ -4,8 +4,6 @@
 
 ###General Stuff
 
-- [Protocols](https://github.com/WikidataQuality/WikidataQuality/wiki/Protocols)
-
 - [Useful Links](https://github.com/WikidataQuality/WikidataQuality/wiki/Collection-of-useful-links)
 
 - [Constraints Summary](https://github.com/WikidataQuality/WikidataQuality/wiki/Constraints)
@@ -14,7 +12,8 @@
 
 
 
-###Initial Project Ideas
+###Other Stuff
 
-- ...
+- [Protocols](https://github.com/WikidataQuality/WikidataQuality/wiki/Protocols)
+- [Initial Project Ideas]()
  
