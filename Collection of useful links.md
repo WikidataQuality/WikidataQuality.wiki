@@ -12,6 +12,11 @@
 * [Wikimedia Sprint Tasks](http://sb.wmflabs.org)
 * [Github site of Wikimedia including Wikidata](https://github.com/wmde/)
 
+## Wikidata: Statements on Properties
+* [Project Proposal](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Property_metadata)
+* [Bug 49554](https://bugzilla.wikimedia.org/show_bug.cgi?id=49554)
+* [Bug 73302](https://bugzilla.wikimedia.org/show_bug.cgi?id=73302)
+
 ## Wikidata: Constraint Violations
 * [Constraint violation report input](https://www.wikidata.org/wiki/Wikidata:Constraint_violation_report_input)
 * [Constraint violations summary](https://www.wikidata.org/wiki/Wikidata:Database_reports/Constraint_violations/Summary)
