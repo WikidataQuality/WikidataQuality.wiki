@@ -106,7 +106,7 @@ In case of Wikipedia mentioned as a reference, it might be possible to provide t
 
 # Validation based on external data
 
-_Using all kinds of external sources (i. e. web-accessible, open databases) to validate the data, test its plausibility and check the references._
+_Using all kinds of external sources (i. e. web-accessible, open databases) to validate the data, test its plausibility and check the references._  
 _Note: Since we want to focus mainly on the data within Wikidata, we have agreed on postponing this idea temporarily._
 
 ## Problems:
