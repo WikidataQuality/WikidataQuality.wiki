@@ -13,5 +13,5 @@
 ###Other Stuff
 
 - [Protocols](https://github.com/WikidataQuality/WikidataQuality/wiki/Protocols)
-- [Initial Project Ideas]()
+- [Initial Project Ideas](https://github.com/WikidataQuality/WikidataQuality/wiki/Initial-Project-Ideas)
  
