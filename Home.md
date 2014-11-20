@@ -22,7 +22,7 @@ BP2014N1-intern@hpi.de
 ## The project
 We are currently working on two different approaches to improve the data quality on wikidata.
 
-* [Data validation using external databases](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
+* [Data Validation Using External Databases](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
 
   * Detecting items that contain statements about external database identifiers,
   * Cross-checking other data within these items with the respective third-party databases,
