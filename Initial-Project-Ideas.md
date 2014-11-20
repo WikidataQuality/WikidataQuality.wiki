@@ -119,7 +119,3 @@ _Note: Since we want to focus mainly on the data within Wikidata, we have agreed
   * specific subsets (like film) could be compared with other databases (IMDb)
 * Search for other references (search engine results)
 * Validate plausibility (like size of a planet, or few value possibilities like gender by web search)
-
-***
-
-Note: _Since we want to focus mainly on the data within Wikidata, we have agreed on postponing this idea temporarily._
