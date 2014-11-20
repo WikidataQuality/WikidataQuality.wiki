@@ -1,7 +1,7 @@
 WikidataQuality
 ===============
 
-Welcome to the WikidataQuality wiki!
+Welcome to the WikidataQuality Wiki!
 
 ## The team
 
@@ -20,12 +20,22 @@ For questions and suggestions please contact our communicator or drop us a few l
 BP2014N1-intern@hpi.de
 
 ## The project
-We are currently working on three different ideas to improve the data quality on wikidata.
+We are currently working on two different approaches to improve the data quality on wikidata.
 
-* [Transparent error recognition](https://github.com/WikidataQuality/WikidataQuality/wiki/Transparent-error-recognition)
-  * Noticing errors at editing time and giving the user advice on how to avoid them by checking constraints and suggesting solutions to violations
-* [Adding references](https://github.com/WikidataQuality/WikidataQuality/wiki/Adding-References)
-  * Making it easier to enter new references, giving recommendations on how to reference a source and checking if a reference is necessary
-* [Validation based on external data](https://github.com/WikidataQuality/WikidataQuality/wiki/Validation-based-on-external-data)
-  * Using all kinds of external sources (i. e. web-accessible, open databases) to validate the data, test its plausibility and check the references
-  * Note: _Since we want to focus mainly on the data within Wikidata, we have agreed on postponing this idea temporarily._
+* [External databases foo](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
+
+  Our goals are:
+  * Detecting items that contain statements about external database identifiers,
+  * Cross-checking other data within these items with the respective third-party databases,
+  * Thus securing the correctness of the data in those items,
+  * Where appropriate suggesting different values if the validation failed, and finally
+  * Adding the external database as a reference.
+
+* [Constraint violation foo](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
+
+  Our goals are:
+  * Allowing for more complex constraints (as statements on properties),
+  * Showing an editor of a claim which constraints exist on a given property,
+  * Highlighting constraint violations directly where they occur (on a statement or property), and
+  * Making it possible to put deliberate violations on a whitelist,
+  * Thus making it easier to see which data should be revised and lowering the total number of violations.
