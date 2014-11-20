@@ -22,7 +22,7 @@ BP2014N1-intern@hpi.de
 ## The project
 We are currently working on two different approaches to improve the data quality on wikidata.
 
-* [External databases foo](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
+* [Data validation using external databases](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
 
   Our goals are:
   * Detecting items that contain statements about external database identifiers,
@@ -31,7 +31,7 @@ We are currently working on two different approaches to improve the data quality
   * Where appropriate suggesting different values if the validation failed, and finally
   * Adding the external database as a reference.
 
-* [Constraint violation foo](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
+* [Using constraints more effectively](https://github.com/WikidataQuality/WikidataQuality/wiki/???)
 
   Our goals are:
   * Allowing for more complex constraints (as statements on properties),
