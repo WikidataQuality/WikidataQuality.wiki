@@ -1,4 +1,4 @@
-We are currently working on three different ideas to improve the data quality on Wikidata.
+We were working on three different ideas to improve the data quality on Wikidata.
 
 # Transparent error recognition
 
