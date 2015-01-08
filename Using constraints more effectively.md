@@ -6,11 +6,10 @@ Secondly, the implementation of constraints is going to change and we are going 
 ## Our Ideas and Mockups
 
 ### Highlighting constraint violation
-Once found, a constraint violation should be easily visible. The concept that came to mind first was adding an exclamation mark (in different stages of severeness) directly at the statement on the item page.
-
-![](https://github.com/WikidataQuality/WikidataQuality/blob/master/images/early_mockups/highlighting_constraint_violation_severeness.png)
+Once found, a constraint violation should be easily visible. The concept that came to mind first was adding an exclamation mark (maybe in different colors to state different stages of severeness) directly at the statement on the item page.
 
 ### Dealing with highlighted constraint violation
 A user should be able to gain more information by clicking on the exclamation mark. Additionally there should be hints what to do and links to the relating position.
 
-![](https://github.com/WikidataQuality/WikidataQuality/blob/master/images/early_mockups/highlighting_constraint_violations_edit.png)
+![](https://github.com/WikidataQuality/WikidataQuality/blob/master/media/mockups/constraints/Paris.jpg)
+![](https://github.com/WikidataQuality/WikidataQuality/blob/master/media/mockups/constraints/Berlin.jpg)
