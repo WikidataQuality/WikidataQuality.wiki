@@ -8,17 +8,17 @@ Detailed Example: sister city --> symmetric (other improvement suggestions on co
 
 ### While editing
 * When adding a totally new sister city:
-![adding totally new sister city](https://github.com/WikidataQuality/WikidataQuality/blob/master/images/really_early_mockups/Buxtehude.jpg)
+![adding totally new sister city](https://github.com/WikidataQuality/WikidataQuality/tree/master/media/mockups/initial_ideas/Buxtehude.jpg)
 * The user can let us automatically add the symmetric value or first add a reference for it that we would adopt when he has finished
 
 * When you are on a page that has a sister city, but the sister city doesn't reference back or the city is a sister city of itself
-![editing a page with missing back-references](https://github.com/WikidataQuality/WikidataQuality/blob/master/images/really_early_mockups/Washington.jpg)
+![editing a page with missing back-references](https://github.com/WikidataQuality/WikidataQuality/tree/master/media/mockups/initial_ideas/Washington.jpg)
 * Paris doesn't reference back --> red exclamation mark
  * user can let us automatically add the the current city as a sister city of the referenced item or ignore the warning or reports us that the warning is unnecessairy
  * same for self-reference: delete, ignore or report
 
 * When you are on a page that is referenced by other pages but doesn't list them itself
-![missing cities ](https://github.com/WikidataQuality/WikidataQuality/blob/master/images/really_early_mockups/Paris.jpg) 
+![missing cities ](https://github.com/WikidataQuality/WikidataQuality/tree/master/media/mockups/initial_ideas/Paris.jpg) 
 * red exclamation mark makes the user aware that there might be a problem
  * popup describes problem and gives the user a dropdown menu to add missing cities
  * when he clicks on one of those cities, he gets back to the familiar adding menue
@@ -81,11 +81,11 @@ We identified the constant adding of items needed as values for the reference as
 But while we are not able to autocomplete the record of a book just by its title and the aid of external databases, the item has to be created by the editor.  
 We thought of simplifying the process by adding a "create item" drop-down list box that leads to a menu that contains the different types of sources (book, newspaper article, databases, ...).
 
-<img src="https://github.com/WikidataQuality/WikidataQuality/blob/master/images/really_early_mockups/mockup_01.png" alt="suggestions" height="100"> <img src="https://github.com/WikidataQuality/WikidataQuality/blob/master/images/really_early_mockups/mockup_02.png" alt=""create item" box" height="100">
+<img src="https://github.com/WikidataQuality/WikidataQuality/tree/master/media/mockups/initial_ideas/mockup_01.png" alt="suggestions" height="100"> <img src="https://github.com/WikidataQuality/WikidataQuality/tree/master/media/mockups/initial_ideas/mockup_02.png" alt=""create item" box" height="100">
 
 Selecting one triggers a partly predefined pop-up or something similar that already contains the at least demanded properties (e.g. a book is an instance of book and requires a title and an author).
 
-<img src="https://github.com/WikidataQuality/WikidataQuality/blob/master/images/really_early_mockups/mockup_03.png" alt="menu" height="200"> <img src="https://github.com/WikidataQuality/WikidataQuality/blob/master/images/really_early_mockups/mockup_04.png" alt="pop-up" height="200">
+<img src="https://github.com/WikidataQuality/WikidataQuality/tree/master/media/mockups/initial_ideas/mockup_03.png" alt="menu" height="200"> <img src="https://github.com/WikidataQuality/WikidataQuality/tree/master/media/mockups/initial_ideas/mockup_04.png" alt="pop-up" height="200">
 
 ## Hints while editing statements
 To get users to add references when editing statements, a short notice can be shown, that informs the users about the importance of sources in Wikidata. In some cases sources are not required (see [help page](http://www.wikidata.org/wiki/Help:Sources#When_to_source_a_statement)). Then this notice must not be displayed.
