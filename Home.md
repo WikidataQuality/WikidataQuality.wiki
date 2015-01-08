@@ -1,5 +1,8 @@
-Welcome to the WikidataQuality wiki!
+Welcome to the Wikidata Quality wiki!
 
-We are a team of students from [Hasso-Plattner-Institute](http://hpi.de/en.html) in Potsdam, Germany. For our Bachelor's project we're working together with the team of [Wikidata](http://wikidata.org) to ensure the data quality.
+Sub-projects:
+
+* [[Using constraints more effectively]]
+* [[Data validation using external databases]]
   
-Read more [[about our project|]] or [[about us|]].
+More [[about us|The Wikidata Quality Team]]
