@@ -13,7 +13,7 @@
 * [Github site of Wikimedia including Wikidata](https://github.com/wmde/)
 
 ## Wikidata: Statements on Properties
-* [Project Proposal](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Property_metadata)
+* [Property Proposal](https://www.wikidata.org/wiki/Wikidata:Property_proposal/Property_metadata)
 * [Bug 49554](https://bugzilla.wikimedia.org/show_bug.cgi?id=49554)
 * [Bug 73302](https://bugzilla.wikimedia.org/show_bug.cgi?id=73302)
 
