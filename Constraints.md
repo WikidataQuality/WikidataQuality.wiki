@@ -1,33 +1,3 @@
-Since it is now possible to create statements on properties, it is possible to move the constraints from the talk pages directly to the properties. To be able to find constraint violoations and create the violation reports, one has to recognize the constraints beside the other statements on properties. 
-
-Therefore, the constraints should be defined in a specific way. We see two different kinds of constraints. Constraints, that link between properties and constraints that don't.
-
-For the constraints that don't link between properties one should simply define it via 'instance of' 'xyz constraint', where 'xyz constraint should be an item with a statement 'subclass of' 'constraint'.  
-This would be applicable for constraints like single value, unique value etc. It would mean, that we need multiple items that can be recognized as constraint items because they are subclasses of the abstract constraint-class. 
-One example:
-{{P|345}} 
-: 'instance of' 'unique value constraint'
-: 'instance of' 'single value constraint'
-
-Unique value constraint (Q1987654321)
-: 'subclass of' 'constraint'
-
-Single value constraint (Q1987654322)
-: 'subclass of' 'constraint'
-
-For constraints that link between properties, like inverse or symmetric, one needs a different approach. Here, we should define new properties. For example:
-{{P|361}}:
-: 'inverse of' 'has part'
-
-In order to recognize it as a constraint property, it should have a statement which says 'subproperty of' 'constraint' where constraint is a abstract property that is only used for recognizing properties as constraints.
-
-{(P1696)}:
-: 'subproperty of' 'constraint'
-
-(Possibly, one could unify it so that both kinds of constraints get recognized via a 'subclass of' or 'subproperty of' instead of distinguis between them, but maybe this is a bit more intuitive.)
-
-This would lay the foundations to migrate the constraints from templates to statements on properties (as discussed above and below) while enable us to create special pages in order to try to find constraint violations.
-
 ## Values
 
 ### Single value
