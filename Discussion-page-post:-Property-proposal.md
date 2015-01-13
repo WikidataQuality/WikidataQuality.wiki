@@ -11,7 +11,7 @@ For '''constraints that do link between properties''', like {{tl|Constraint:Inve
 
 In order to recognize it as a constraint property, it should have a statement which says {{P|1647}} 'Constraint' where 'Constraint' is an abstract property that is only used for recognizing properties as constraints.
 
-''{(P1696)}:
+''{{P|1696}}:
 : {{P|1647}} 'Constraint' ''
 
 
