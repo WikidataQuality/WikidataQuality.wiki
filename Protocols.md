@@ -1,13 +1,13 @@
 ### List of Etherpads used for meetings
-* [Wikidata Quality cw 02-15 (08.01.2014 15:00-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_02-15)
+* [Wikidata Quality cw 02-15 (08.01.2015 15:00-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_02-15)
 * [Wikidata Quality cw 50-14 (11.12.2014 15:00-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_50-14)
 * [Wikidata Quality cw 49-14 (02.12.2014 16:00-18:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_49-14)
 * [Wikidata Quality cw 48-14 (25.11.2014 15:00-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_48-14)
 * [Wikidata Quality cw 47-14 (18.11.2014 15:00-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_47-14)
 * [Wikidata Quality cw 46-14 (11.11.2014 15:00-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_46-14)
-* [Wikidata Quality cw 45-14 (06.11.2014 12:00-13:10)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_45-14)
+* [Wikidata Quality cw 45-14 (06.11.2014 12:00-13:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_45-14)
 
-### 16.10.2014 (16-18 Uhr): Kickoff bei Wikimedia
+### 16.10.2014 (16:00-18:00): Kickoff bei Wikimedia
 1. Vorstellungsrunde
 2. Präsentation Wikimedia Deutschland
   * Vision: freies Wissen, keine Werbung!
