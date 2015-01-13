@@ -3,7 +3,7 @@ Since it is now possible to create statements on properties, it is possible to d
 Therefore, the constraints should be defined in a specific way. We see two different kinds of constraints. Constraints that link between properties and constraints that don't.
 
 
-For '''constraints that do link between properties''', like {{tl|Constraint:Inverse}} or {{tl|Constraint:Symmetric}}, one needs a different approach. Here, we should define new properties.
+For '''constraints that do link between properties''', like {{tl|Constraint:Inverse}} or {{tl|Constraint:Symmetric}}, we are planning to define new properties.
 
 ''For example:
 {{P|361}}:
