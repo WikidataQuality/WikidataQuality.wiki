@@ -69,7 +69,7 @@ As described, some can be mapped more or less directly to '''new properties'''. 
 <references />
 
 
-Some other constraints can be modeled as {{P|31}} a specific class<ref name="Using Instance of">You might ask: Why don't we just model them as properties on properties, e.g. in a way that an identifier has a property 'Unique value'? The answer simply is, that a property can only have a property in the context of a statement, which means that a value has to be assigned to it. Lacking a data type 'void', all we can do is making the detour and expressing this as 'instance of' the respective class item.</ref>. That is, we may also need '''new items''' to be introduced.
+Some other constraints can be modeled as {{P|31}} a specific class<ref name="Using Instance of">. You might ask: Why don't we just model them as properties on properties, e.g. in a way that an identifier has a property 'Unique value'? The answer simply is, that a property can only have a property in the context of a statement, which means that a value has to be assigned to it. Lacking a data type 'void', all we can do is making the detour and expressing this as 'instance of' the respective class item.</ref>. That is, we may also need '''new items''' to be introduced.
 
 As can be seen above, some have already been created: {{Q|18647515}}, {{Q|18647518}}, {{Q|18647519}}, {{Q|18647520}}, {{Q|18647521}}, {{Q|18647522}}<br />
 These are our proposals:
