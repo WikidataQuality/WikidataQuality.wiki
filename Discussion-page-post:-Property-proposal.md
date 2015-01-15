@@ -16,7 +16,7 @@ In order to recognize it as a constraint property, it should have a statement wh
 
 
 The '''constraints that don't link between properties''' should simply be defined as {{P|31}} 'xyz constraint', where 'xyz constraint' should be an item with a statement {{P|1647}} 'Constraint'.
-This would be applicable for constraints like {{tl|Constraint:Single value}}, {{tl|Constraint:Unique value}} etc. It would mean that we need multiple items, each of which can be recognized as a constraint item because it is a subclass of the abstract constraint-class.
+This would be applicable for constraints like {{tl|Constraint:Single value}}, {{tl|Constraint:Unique value}} etc. It would mean that we need multiple new properties, each of which can be recognized as a constraint because it is a subproperty of the abstract constraint-property.
  
 ''One example:
 {{P|345}} 
