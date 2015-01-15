@@ -15,7 +15,7 @@ In order to recognize it as a constraint property, it should have a statement wh
 : {{P|1647}} 'Constraint' ''
 
 
-The '''constraints that don't link between properties''' should simply be defined as {{P|31}} 'xyz property', where 'xyz property' should be an item with a statement {{P|279}} 'Constraint'.
+The '''constraints that don't link between properties''' should simply be defined as {{P|31}} 'xyz constraint', where 'xyz constraint' should be an item with a statement {{P|1647}} 'Constraint'.
 This would be applicable for constraints like {{tl|Constraint:Single value}}, {{tl|Constraint:Unique value}} etc. It would mean that we need multiple items, each of which can be recognized as a constraint item because it is a subclass of the abstract constraint-class.
  
 ''One example:
@@ -24,13 +24,11 @@ This would be applicable for constraints like {{tl|Constraint:Single value}}, {{
 : {{P|31}} 'Single value property'
 
 'Unique value property'
-: {{P|279}} 'Constraint'
+: {{P|1647}} 'Constraint'
 
 'Single value property'
-: {{P|279}} 'Constraint' ''
+: {{P|1647}} 'Constraint' ''
 
-
-(Possibly, one could unify it so that both kinds of constraints get recognized via a {{P|279}} or {{P|1647}} instead of distinguishing between them, but maybe this is a bit more intuitive.)
 
 This would lay the foundations to migrate the constraints from templates to statements on properties (as discussed above and below) and enable us to create special pages in order to try to find constraint violations.
 
