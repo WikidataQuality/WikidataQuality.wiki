@@ -4,8 +4,9 @@
 * [Import test data from Wikidata to local instance](https://github.com/WikidataQuality/WikidataQuality/wiki/Import-test-data-from-Wikidata-to-local-instance)
 
 ## Connect and work on labs instance
-* Connect to terminal on labs instance using ssh
-* Using graphical file managers to access labs instance
+* [[Access the labs instance via PuTTY]]
+* [[Access the labs instance via WinSCP]]
+* [[Access for Mac]]
 
 ## Working with PHP
 * Debugging with phpStorm and XDebug
