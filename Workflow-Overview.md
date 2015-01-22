@@ -15,4 +15,4 @@
 * Create database tables when running update script
 
 ## Version Management
-* Working with Gerrit
+* [Working with Gerrit](https://github.com/WikidataQuality/WikidataQuality/wiki/Working-with-gerrit)
