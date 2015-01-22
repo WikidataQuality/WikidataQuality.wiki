@@ -1,7 +1,7 @@
 ## Preparation
 ### Prerequisites
 * Python 2.7.*
-* latest version of Mediawiki and Wikibase extensions
+* latest version of MediaWiki and Wikibase extensions
 
 ### Download and configure import tool
 Clone _PropertySuggester-Python_ to your local system.
@@ -13,7 +13,7 @@ Checkout _propertyImporter_ branch.
     cd propertyImporter
     git checkout propertyImporter
 
-Install dependencies
+Install dependencies.
 
     pip install -r requirements.txt
 
@@ -41,3 +41,23 @@ Install dependencies
 * _--end \<id\>_: Entity id, at which the importer tool should stop. (default: 1700)
 * _--loaditems_: Load items instead of properties.
 * _--writejustdummies_: Override all entities with dummy entries.
+
+## Troubleshooting
+If you encounter problems, try one of these procedures
+
+### Delete old properties and items
+In some cases PropertyImporter fails because of existing items and/or properties. You can try to delete them first.
+
+Run the following SQL statements on your mediawiki database. Maybe you should backup your database first.
+
+    DELETE FROM page WHERE page_namespace IN (120, 121, 122, 123);
+    DELETE FROM wb_changes;
+    DELETE FROM text;
+    DELETE FROM wb_entity_per_page;
+    DELETE FROM wb_id_counters;
+    DELETE FROM wb_property_info;
+    DELETE FROM wb_terms;
+
+Now run maintenance script in mediawiki root directory:
+
+    php maintenance/rebuildall.php
