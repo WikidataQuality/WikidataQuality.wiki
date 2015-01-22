@@ -26,7 +26,7 @@ Gib die entsprechenden Daten ein. Anschließend muss die Datei `LocaleSettings.p
 Klone die Wikidata-Extension in das Verzeichnis `/extensions/`:
 
     cd extensions
-    git clone https://gerrit.wikimedia.org/r/#/admin/projects/mediawiki/extensions/Wikidata
+    git clone git clone https://gerrit.wikimedia.org/r/mediawiki/extensions/Wikidata
 
 Füge folgende Zeilen in die `LocaleSettings.php` ein:
 
