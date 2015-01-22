@@ -1,6 +1,5 @@
 ## Setup, configure and use local instances
 * [Set up Mediawiki with Wikidata extension](https://github.com/WikidataQuality/WikidataQuality/wiki/Set-up-Mediawiki-with-Wikidata-extension)
-
 * [Import test data from Wikidata to local instance](https://github.com/WikidataQuality/WikidataQuality/wiki/Import-test-data-from-Wikidata-to-local-instance)
 
 ## Connect and work on labs instance
