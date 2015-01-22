@@ -43,7 +43,7 @@ Install dependencies.
 * _--writejustdummies_: Override all entities with dummy entries.
 
 ## Troubleshooting
-If you encounter problems, try one of these procedures
+If you encounter problems, try one of these procedures.
 
 ### Delete old properties and items
 In some cases PropertyImporter fails because of existing items and/or properties. You can try to delete them first.
