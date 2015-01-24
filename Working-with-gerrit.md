@@ -19,6 +19,7 @@ Jetzt sollter ihr git-review haben und müsst es noch fertig für den Einsatz ma
 Jetzt könnt ihr erstmal ganz normal am Code arbeiten und mit git add alles hinzufügen, was ihr commiten wollt.
 
 Bei einem Commit ist jetzt aber wichtig, dass er eine Change-ID hat. Generell sollte der Commit folgende Form haben: 
+
 `Your commit summary
 
 Your commit message
