@@ -35,4 +35,8 @@ Jetzt sollte alles fertig sein und ihr könnt mit
 `git review -R`
 "pushen". Hier meint Gerrit: Bitte nur ein Commit auf einmal.
 
-Nach dem Pushen kommt es zu dem "echten" Review-Teil (tbc).
+Nach dem Pushen kommt es zu dem "echten" Review-Teil.
+
+Über das Dashboard unseres Projektes sieht man nun, welche Reviews ausstehen.  [Hier](https://gerrit.wikimedia.org/r/#/c/186095/) findet man meinen Commit. Man kann sich nun über Links auf der Seite bspw. zu einem Pull navigieren, der einem dann einen git-Befehl in die Hand gibt, den man nur kopieren braucht. Hat man sich dann davon überzeugt, dass alles gut ist (oder auch nicht), sucht man auf der Seite den Review-Knopf und gibt eine +2 (oder halt etwas anderes). Nur eine +2 heißt, dass der Commit für gut befunden wurde und endgültig auf dem Branch ankommt.
+
+Alles in allem: Gar nicht soo kompliziert, aber ziemlich umständlich...
