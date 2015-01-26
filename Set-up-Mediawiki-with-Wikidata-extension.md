@@ -9,7 +9,7 @@
 Downloade die aktuelle Mediawiki-Version von der [offiziellen Seite](http://www.mediawiki.org/wiki/Download) und entpacke es in das Verzeichnis `xampp/htdocs/` oder clone das aktuelle Repository:
 
     cd xampp/htdocs/
-    git clone https://gerrit.wikimedia.org/r/p/mediawiki/core.git`
+    git clone https://gerrit.wikimedia.org/r/p/mediawiki/core.git
 
 Das Verzeichnis kann umbenannt werden - so wie es eben in der URL heißen soll, zum Beispiel `/w`. `/wiki` darf nicht verwendet werden.
 
