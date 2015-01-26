@@ -11,7 +11,7 @@ git clone https://github.com/Wikidata-lib/PropertySuggester-Python.git
 
 Checkout _propertyImporter_ branch.
 ```
-cd propertyImporter
+cd PropertySuggester-Python
 git checkout propertyImporter
 ```
 Install dependencies.
