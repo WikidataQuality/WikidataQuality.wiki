@@ -8,7 +8,7 @@
 * [[Access for Mac]]
 
 ## Working with PHP
-* Debugging with phpStorm and XDebug
+* [[Debugging with phpStorm and XDebug]]
 
 ## Developing a MediaWiki extension
 * Structuring extension
