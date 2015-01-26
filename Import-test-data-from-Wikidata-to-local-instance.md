@@ -29,7 +29,7 @@ pip install -r requirements.txt
 **Insert following statement:**
 
 ```php
-return new Result::newSuccess();
+return Result::newSuccess();
 ```
 
 * Before line 160 in _extensions/Wikibase/repo/includes/Validators/SnakValidator.php_
