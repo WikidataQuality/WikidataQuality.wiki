@@ -24,7 +24,7 @@ pip install -r requirements.txt
 * Line 124 & 139 in _extensions/Wikibase/lib/includes/WikibaseDataTypeBuilders.php_
 * Line 58 in _extensions/Wikibase/repo/includes/Validators/EntityConstraintProvider.php_
 * Line 155 in _extensions/Wikibase/repo/includes/Validators/TermValidatorFactory.php_
-* Line 802-806 in _extensions/Wikibase/repo/includes/api/EditEntity.php_
+* Line 790-794 in _extensions/Wikibase/repo/includes/api/EditEntity.php_
 
 **Insert following statement:**
 
