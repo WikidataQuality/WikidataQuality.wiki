@@ -24,12 +24,17 @@ From https://www.jetbrains.com/phpstorm/help/configuring-xdebug.html
     [XDebug]
     zend_extension="<path to php_xdebug.dll>"
     xdebug.remote_enable=1
-    xdebug.remote_port="<the port for XDebug to listen to>" (the default port is 9000)
-    xdebug.profiler_enable=1
-    xdebug.profiler_output_dir="<AMP home\tmp>"
+    xdebug.remote_port=9000
+    xdebug.extended_info=1
+    xdebug.remote_connect_back=1
+    xdebug.remote_log=/tmp/xdebug.log // for troubleshooting
     ```
 
 * Get your phpinfo() output (for example with `php -i > phpinfo.txt`)
 * Visit the [XDebug checker](http://xdebug.org/wizard.php), copy your phpinfo() output and follow the instructions
 
+* In phpStorm check the Debug-Settings (Settings > Languages & Frameworks > PHP > Debug) for the correct port (the one you entered in the php.ini, here 9000)
+* To run and debug your code, choose "Edit Configurations" in the Navigation-Bar and create a PHP Web Application or PHP Script or whatever you need
+  * Choose your server (localhost, 127.0.0.1)
+  * Enter the Start URL (server URL to your Special Page)
  
