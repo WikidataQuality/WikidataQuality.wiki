@@ -1,3 +1,6 @@
+## Wikibase Documentation
+* [http://wbdoc.wmflabs.org/](http://wbdoc.wmflabs.org/)
+
 ## General stuff
 * [Wikidata Glossary](https://www.wikidata.org/wiki/Wikidata:Glossary)
 * [List of all properties](http://www.wikidata.org/wiki/Wikidata:List_of_properties/all_in_one_table)
