@@ -5,7 +5,7 @@
 ## Connect and work on labs instance
 * [[Access the labs instance via PuTTY]]
 * [[Access the labs instance via WinSCP]]
-* [[Access for Mac]]
+* Access for Mac
 
 ## Working with PHP
 * [[Debugging with phpStorm and XDebug]]
@@ -13,6 +13,7 @@
 ## Developing a MediaWiki extension
 * Structuring extension
 * Create database tables when running update script
+* [[Testing]]
 
 ## Version Management
 * [Working with Gerrit](https://github.com/WikidataQuality/WikidataQuality/wiki/Working-with-gerrit)
