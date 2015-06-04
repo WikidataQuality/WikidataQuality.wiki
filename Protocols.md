@@ -1,4 +1,5 @@
 ### List of Etherpads used for meetings
+* [Wikidata Quality cw 23-15 (04.06.2015 15:15-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_23-15)
 * [Wikidata Quality cw 22-15 (28.05.2015 15:15-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_22-15)
 * [Wikidata Quality cw 21-15 (21.05.2015 15:15-16:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_21-15)
 * [Wikidata Quality cw 20-15 (13.05.2015 12:00-13:00)](http://etherpad.wikimedia.org/p/Wikidata_Quality_cw_20-15)
